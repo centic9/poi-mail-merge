@@ -15,7 +15,7 @@ plugins {
     id 'io.codearte.nexus-staging' version '0.30.0'
 
     // https://gradle-pitest-plugin.solidsoft.info/
-    id 'info.solidsoft.pitest' version '1.15.0'
+    id 'info.solidsoft.pitest' version '1.19.0'
 }
 
 apply plugin: 'de.thetaphi.forbiddenapis'
@@ -87,7 +87,7 @@ dependencies {
 }
 
 wrapper {
-    gradleVersion = '8.14.7'
+    gradleVersion = '9.9.3'
 }
 
 test {
