@@ -77,7 +77,7 @@ dependencies {
     implementation 'org.apache.poi:poi:6.0.0'
     implementation 'org.apache.poi:poi-ooxml:6.0.0'
     implementation 'org.apache.poi:poi-ooxml-lite:6.0.0'
-    implementation 'org.apache.poi:poi-scratchpad:6.0.0'
+    implementation 'org.apache.poi:poi-scratchpad:6.0.1'
 
 	runtimeOnly 'org.apache.logging.log4j:log4j-core:2.26.1'
 
